@@ -48,11 +48,12 @@ ping-pong GEMM kernels for NVIDIA Blackwell GPUs.
 
 - Optimized A-scale data movement through shared memory.
 - Retained TMA transfers for the remaining operands.
-- Measured 5.27% lower median graph latency on an RTX 5070
-  for a 16x2048x7168 workload with 32 groups.
-- Measured 1.91% lower median graph latency for a
-  16x7168x2048 workload.
 - Validated output data and scales against reference results.
+
+Compared with the 128-row ping-pong kernel on an RTX 5070, the 64-row
+kernel reduced median graph latency by **5.27%** for `16x2048x7168`
+and **1.91%** for `16x7168x2048`. Both benchmarks used 32 distinct
+groups and five processes per shape.
 
 [View implementation and benchmarks](https://github.com/NVIDIA/cutlass/pull/4001)
 — Under review
@@ -122,10 +123,6 @@ quadratic programming solver.
 
 [View implementation](https://github.com/PREDICT-EPFL/cupiqp/pull/20)
 
-### Additional Open-Source Contributions
-
-- [freedesktop.org — GitLab](https://gitlab.freedesktop.org/ShriramShastry)
-
 ---
 
 ## Current Engineering Work
@@ -150,35 +147,26 @@ for LLVM libc.
 
 ## Engineering Services
 
-I help engineering teams identify and resolve computational
-bottlenecks in performance-critical software.
-
 ### Performance Optimization
 
-- CPU, GPU and DSP performance engineering
-- SIMD vectorization of existing scalar algorithms
-- CUDA and CUTLASS kernel development
-- AI and HPC computational kernel optimization
-- Architecture-specific performance tuning
-- Performance regression investigation
+- Profile CPU, GPU and DSP workloads to locate bottlenecks.
+- Vectorize scalar algorithms with SIMD.
+- Optimize CUDA and CUTLASS kernels for AI and scientific computing.
+- Diagnose performance regressions with reproducible benchmarks.
 
 ### Numerical Software Development
 
-- High-performance mathematical library development
-- Floating-point to fixed-point algorithm conversion
-- Fixed-point and mixed-precision implementation
-- Mathematical approximation and range reduction
-- Numerical accuracy and precision analysis
-- Embedded DSP algorithm implementation
+- Develop mathematical libraries and embedded DSP kernels.
+- Convert floating-point algorithms to fixed-point or mixed precision.
+- Design polynomial approximations and range reduction algorithms.
+- Measure numerical error and test rounding and boundary cases.
 
 ### Compiler and Systems Engineering
 
-- Compiler optimization and generated-code analysis
-- LLVM and SIMD compiler development
-- Hardware-aware algorithm design
-- Technical feasibility studies and proof-of-concept development
-- Independent technical reviews and performance audits
-- Open-source development and upstream integration
+- Analyze compiler output and identify missed optimizations.
+- Develop LLVM and SIMD compiler improvements.
+- Evaluate technical feasibility through prototypes and performance audits.
+- Prepare and submit changes to upstream open-source projects.
 
 ---
 
@@ -197,16 +185,9 @@ validation.
 
 ## Technical Consulting & Collaboration
 
-From embedded fixed-point DSP algorithms to SIMD mathematical
-libraries and GPU compute kernels, I work with engineering teams
-to improve computational efficiency, numerical reliability
-and hardware utilization.
-
-For specialized engineering services, technical consulting,
-performance optimization or collaborative development,
-please get in touch.
-
-**Email:** sriramshastry@gmail.com
+For a performance review, kernel optimization or numerical accuracy
+assessment, [contact me on LinkedIn](https://www.linkedin.com/in/shriram-shastry-a6901542).
+Include the target hardware, workload and performance or accuracy goal.
 
 ---
 
