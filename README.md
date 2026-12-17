@@ -80,7 +80,7 @@ and varying floating-point operations.
 - [Correct reciprocal and reciprocal-square-root special cases](https://github.com/ispc/ispc/pull/3999)
 - [Validate uniform and varying exponential results](https://github.com/ispc/ispc/pull/3996)
 
-Both contributions are merged upstream.
+
 
 ### Sound Open Firmware — Fixed-Point Mathematics & DSP Optimization
 
