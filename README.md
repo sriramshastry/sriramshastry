@@ -1,21 +1,24 @@
 # Sriram Shastry
 
-### CPU, GPU & DSP Performance Engineering | Numerical Computing | Compiler Technology
+### CPU, GPU & DSP Performance Engineering | Numerical Computing | HPC
 
-I help engineering teams accelerate computationally intensive software
-through hardware-aware algorithms, SIMD vectorization, GPU kernel
-optimization and compiler engineering.
+**From fixed-point DSP algorithms to SIMD mathematical libraries
+and GPU compute kernels, I turn mathematical complexity into
+hardware-efficient software.**
 
-My expertise spans fixed-point and floating-point numerical computing,
-from embedded DSP implementations to high-performance CPU and GPU
-architectures.
+I help engineering teams improve computational performance,
+numerical accuracy and hardware utilization through algorithm
+design, compiler optimization and architecture-aware programming.
 
-I work at the intersection of mathematics, computer architecture
-and software engineering, translating numerical algorithms into
-efficient, accurate and hardware-optimized implementations.
+My engineering work spans embedded signal processing, mathematical
+libraries, compiler infrastructure, scientific computing and
+AI acceleration.
 
-**Open-source contributions across LLVM, Intel ISPC, NVIDIA CUTLASS
-and Sound Open Firmware (SOF).**
+**Open-source contributions and ongoing submissions across LLVM,
+Intel ISPC, NVIDIA CUTLASS, Sound Open Firmware, FreeBSD and cuPIQP.**
+
+[Technical Consulting & Collaboration](#technical-consulting--collaboration)
+| [LinkedIn](https://www.linkedin.com/in/shriram-shastry-a6901542)
 
 ---
 
@@ -104,6 +107,21 @@ implementations for resource-constrained execution environments.
 
 [View SOF contributions](https://github.com/thesofproject/sof/commits?author=ShriramShastry)
 
+### FreeBSD — System Mathematical Libraries
+
+Proposed bit-level implementations for floating-point rounding
+and C23 roundeven support in the FreeBSD mathematical library.
+
+[View implementation](https://github.com/freebsd/freebsd-src/pull/2414)
+
+### cuPIQP — GPU Numerical Optimization
+
+Proposed a Warp-based implementation of scaled FP64 symmetric
+rank-k updates (SYRK) for KKT matrix assembly in a GPU-based
+quadratic programming solver.
+
+[View implementation](https://github.com/PREDICT-EPFL/cupiqp/pull/20)
+
 ### Additional Open-Source Contributions
 
 - [freedesktop.org — GitLab](https://gitlab.freedesktop.org/ShriramShastry)
@@ -189,8 +207,6 @@ performance optimization or collaborative development,
 please get in touch.
 
 **Email:** sriramshastry@gmail.com
-
-**LinkedIn:** www.linkedin.com/in/shriram-shastry-a6901542
 
 ---
 
